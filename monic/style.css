@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:800px;
+    text-align:center;
+    color:white;
+    padding:40px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    opacity:.9;
+    margin-bottom:40px;
+}
+
+.message-box{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:35px;
+    min-height:180px;
+    box-shadow:0 8px 30px rgba(0,0,0,.15);
+}
+
+#typewriter{
+    font-size:1.4rem;
+    line-height:1.8;
+    border-right:3px solid white;
+    padding-right:5px;
+    display:inline;
+    animation:blink .8s infinite;
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+button{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:1rem;
+    font-weight:600;
+    background:white;
+    color:#ff4f81;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+.music-player{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(12px);
+    padding:15px 20px;
+    border-radius:20px;
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.song-title{
+    margin-bottom:10px;
+    font-size:.9rem;
+}
+
+.final-message{
+    display:none;
+    margin-top:25px;
+    font-size:1.6rem;
+    font-weight:600;
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
